@@ -188,7 +188,7 @@ function switchColorScheme() {
 
 <style lang="scss">
 @use "sass:meta";
-@use "github:microsoft/fluentui-blazor?branch=dev&path=/src/Core/wwwroot/css/reboot.css";
+@use "github:microsoft/fluentui-blazor?branch=archive-v4&path=/src/Core/wwwroot/css/reboot.css";
 @use "highlight.js/scss/vs.scss";
 
 @media (prefers-color-scheme: dark) {

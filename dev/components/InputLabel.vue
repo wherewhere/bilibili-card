@@ -15,7 +15,7 @@ defineProps<{
 </script>
 
 <style lang="scss" scoped>
-@use "github:microsoft/fluentui-blazor?branch=dev&path=/src/Core/Components/Label/FluentInputLabel.razor.css";
+@use "github:microsoft/fluentui-blazor?branch=archive-v4&path=/src/Core/Components/Label/FluentInputLabel.razor.css";
 
 .input-label .fluent-input-label {
     display: flex;

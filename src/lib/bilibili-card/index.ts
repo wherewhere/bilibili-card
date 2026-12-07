@@ -52,7 +52,7 @@ export default function bilibiliCard(options = { image_proxy: "https://images.we
                     "}",
                     "</script>"
                 ].join('\n');
-                return await compileSFCAsync(code, id);
+                return compileSFCAsync(code, id);
             }
         }
     } as Plugin;

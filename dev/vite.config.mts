@@ -7,7 +7,9 @@ import markdown from "./helpers/markdown.mts";
 import _eval from "./helpers/eval.mts";
 import githubImporter from "./helpers/github-importer.mts";
 import bilibiliCard from "../src/lib/bilibili-card/index.ts" with {type: "module"};
+import svgo from "postcss-svgo";
 import cssnano from "cssnano";
+import advanced from "cssnano/presets/advanced";
 import getOutputOptions from "./helpers/output.mts";
 
 export default defineConfig({
@@ -48,15 +50,16 @@ export default defineConfig({
         },
         postcss: {
             plugins: [
+                svgo(),
                 cssnano({
-                    preset: [
-                        "advanced",
-                        { discardUnused: { fontFace: false } }
-                    ],
+                    preset: advanced,
+                    options: { discardUnused: { fontFace: false } }
                 })
             ]
         },
-        devSourcemap: true
+    },
+    dev: {
+        sourcemap: true
     },
     build: {
         outDir: "dist",

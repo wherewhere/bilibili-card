@@ -657,12 +657,12 @@ export async function getMessageAsync<T extends CardType>(type: T, id: string, l
         case "user":
             return getUserMessage(id, token, log) as CardInfo<T>;
         case "live":
-            return await getLiveMessage(id, token, async (id, log) => {
+            return getLiveMessage(id, token, async (id, log) => {
                 const token = await fetch(getApi(id, "user"))
                     .then(x => x.json())
                     .catch(ex => ex.toString());
                 return getUserMessage(id, token, log);
-            }, log) as CardInfo<T>;
+            }, log) as Promise<CardInfo<T>>;
         case "bangumi":
             return getBangumiMessage(id, token, log) as CardInfo<T>;
         case "audio":

@@ -55,7 +55,7 @@ const esPlugin = [resolveConfig, babelESConfig, postcssConfig, urlConfig];
 const esFallbackPlugin = [resolveConfig, babelESFallbackConfig, postcssFallbackConfig, urlConfig, esFallbackDefine];
 const dtsPlugin = [dtsConfig, postcssConfig];
 
-/** @type {import("rollup").RollupOptions[]} */
+/** @type {readonly import("rollup").RollupOptions[]} */
 export default [{
     external: ["@vue/compiler-sfc", "jsdom"],
     input: ["src/index.ts", "src/components/index.ts"],

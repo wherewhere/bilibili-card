@@ -73,7 +73,7 @@ export interface IBiliBiliCard extends IBiliBiliCardInfo {
     author?: string;
     cover?: string;
     duration?: string;
-    infoTypes?: string | InfoType[];
+    infoTypes?: string | readonly InfoType[];
     imageProxy?: string;
     theme?: string;
 }
@@ -90,15 +90,15 @@ const themeLink = computed(() => getTheme(theme));
 const backgroundImage = computed(() => cover ? `url(${getBackgroundUrl(imageProxy || defaultProxy, cover)})` : '');
 const hasDurationFlag = computed(() => hasDuration(type));
 
-function getInfoTypes(infoTypes: string | InfoType[] | undefined, type: CardType) {
+function getInfoTypes(infoTypes: string | readonly InfoType[] | undefined, type: CardType) {
     if (!infoTypes) {
         return getDefaultInfoTypes(type);
     }
     else if (infoTypes instanceof Array) {
-        return infoTypes as InfoType[];
+        return infoTypes as readonly InfoType[];
     }
     else if (typeof infoTypes === "string") {
-        return infoTypes.split(/[,|\s+]/).filter(x => x != '') as InfoType[];
+        return infoTypes.split(/[,|\s+]/).filter(x => x != '') as readonly InfoType[];
     }
     else {
         return [];
