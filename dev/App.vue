@@ -78,7 +78,7 @@ provideFluentDesignSystem()
         <footer class="footer">
             <span>Copyright © 2017 - {{ year }} {{ author }}. All Rights Reserved</span>
             <div style="flex-grow: 1;"></div>
-            <a href="https://github.com/wherewhere/hexo-tag-bilibili-card" target="_blank"
+            <a href="https://github.com/wherewhere/bilibili-card" target="_blank"
                 rel="noopener noreferrer">Github</a>
         </footer>
     </div>
