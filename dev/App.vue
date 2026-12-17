@@ -78,8 +78,7 @@ provideFluentDesignSystem()
         <footer class="footer">
             <span>Copyright © 2017 - {{ year }} {{ author }}. All Rights Reserved</span>
             <div style="flex-grow: 1;"></div>
-            <a href="https://github.com/wherewhere/bilibili-card" target="_blank"
-                rel="noopener noreferrer">Github</a>
+            <a href="https://github.com/wherewhere/bilibili-card" target="_blank" rel="noopener noreferrer">Github</a>
         </footer>
     </div>
 </template>
@@ -190,6 +189,12 @@ function switchColorScheme() {
 @use "sass:meta";
 @use "github:microsoft/fluentui-blazor?branch=archive-v4&path=/src/Core/wwwroot/css/reboot.css";
 @use "highlight.js/scss/vs.scss";
+
+@font-face {
+    font-family: "DinkieBitmap 9px";
+    src: local("DinkieBitmap 9px"), local("丁卯点阵体 9px"),
+        url("https://cdn.jsdelivr.net/gh/haldai/org-slides@master/style/fonts/DinkieBitmap-9px.woff2") format("woff2");
+}
 
 @media (prefers-color-scheme: dark) {
     @include meta.load-css("highlight.js/scss/vs2015.scss");

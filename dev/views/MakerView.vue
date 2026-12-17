@@ -366,12 +366,6 @@ function createElement<T extends CardType>(imageProxy: string, infoTypes: string
 </script>
 
 <style lang="scss" scoped>
-@font-face {
-    font-family: "DinkieBitmap 9px";
-    src: local("DinkieBitmap 9px"), local("丁卯点阵体 9px"),
-        url("https://cdn.jsdelivr.net/gh/haldai/org-slides@master/style/fonts/DinkieBitmap-9px.woff2") format("woff2");
-}
-
 fluent-select::part(listbox),
 fluent-combobox::part(listbox) {
     max-height: calc(var(--base-height-multiplier) * 30px);
