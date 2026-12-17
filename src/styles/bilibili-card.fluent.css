@@ -1,3 +1,11 @@
+@supports (--a: "a") {
+
+    :host,
+    .video-holder {
+        --component-name: bilibili-card-fluent;
+    }
+}
+
 :root,
 :host {
     --bilibili-accent-color: var(--accent-fill-rest, var(--colorBrandForegroundLink));

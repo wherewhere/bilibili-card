@@ -1,3 +1,11 @@
+@supports (--a: "a") {
+
+    :host,
+    .video-holder {
+        --component-name: bilibili-card-light;
+    }
+}
+
 :root,
 :host {
     --bilibili-accent-color: #fb7299;
