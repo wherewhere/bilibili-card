@@ -68,7 +68,15 @@ export default defineConfig({
             checks: {
                 pluginTimings: false
             },
-            output: getOutputOptions()
+            output: getOutputOptions({
+                groups: [{
+                    name: "vendor",
+                    test: /plugin-vue:|\/(?:@vue\/runtime-core|color-scheme-checker|@fluentui\/web-components|vue-router|@unhead\/vue)\//
+                }, {
+                    name: "bilibili-card",
+                    test: /^(?!.*\/node_modules\/).*(?:\/src\/|\/package\.json$)/
+                }]
+            })
         }
     }
 });
